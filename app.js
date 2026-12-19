@@ -26,7 +26,7 @@ function apiRequest(params) {
       return;
     }
 
-    const callback = "RKproperty" +
+    const callback = "RKhomes" +
       Date.now() + "_" +
       Math.random().toString(36).slice(2);
 
@@ -509,7 +509,7 @@ document.getElementById("menuToggle").onclick = () => {
 document.getElementById("dealerContact").href =
   "https://wa.me/" + CONFIG.DEALER_WHATSAPP +
   "?text=" + encodeURIComponent(
-    "Hello RK Property, I am interested in property."
+    "Hello RK Homes, I am interested in property."
   );
 
 // Toast notification
